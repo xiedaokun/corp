@@ -1,8 +1,8 @@
 import "./globals.css";
 import {Metadata} from "next";
-import {Beau_Rivage} from 'next/font/google'
+import {Bebas_Neue} from 'next/font/google'
 
-const inter = Beau_Rivage({subsets: ["latin"], weight: "400"});
+const inter = Bebas_Neue({subsets: ["latin"], weight: "400"});
 
 export const metadata: Metadata = {
   title: "Create Next App",
